@@ -29,7 +29,7 @@ A cross-platform goal-RPG app — set real-life goals, earn XP, level up, unlock
 `React Native` · `Expo` · `TypeScript` · `Supabase`
 
 ### 🏎️ [Highway Driving Simulator](https://github.com/gulzarpeercodes/Cute-muse/tree/main/Games/highway-driving-simulator) — *play it in your browser*
-A browser-based **3D highway driving game** in a stylised low-poly mountain world — winding roads, pine forests, guardrails and a red coupe. **[▶ Play now](https://gulzarpeercodes.github.io/Cute-muse/highway-driving-simulator/)**
+A browser-based **3D highway driving game** in a stylised low-poly mountain world — winding roads, pine forests, guardrails, a red coupe and endless AI traffic to thread through at speed. **[▶ Play now](https://gulzarpeercodes.github.io/Cute-muse/highway-driving-simulator/)**
 `Three.js` · `TypeScript` · `Vite` · `Rapier.js` · `React`
 
 ### 👕 [Clothing Store Website](https://github.com/gulzarpeercodes/Cute-muse/tree/main/Websites/clothing-store)
