@@ -18,18 +18,14 @@
 
 ## 🧑‍💻 About me
 
-- 🎓 Studying **BSc Economics & Data Science** at **SKUAST Kashmir**
-- 📊 I love where **economics, data and code** meet — numbers that tell a story
-- 🛠️ Currently building **apps, a 3D driving game and websites**, kept together in [**Cute-muse**](https://github.com/gulzarpeercodes/Cute-muse)
-- 🎸 When I'm not coding: **guitar**, playing with **AI**, and sometimes **gaming**
-- 🌱 Always learning — Python projects were where it started, TypeScript is where it's going
+> 📚 **I study economics by day and build apps, games and websites the rest of the time.** 💻
 
 ---
 
 ## 🚀 Featured projects
 
 ### 🎮 [LEVELD](https://github.com/gulzarpeercodes/Cute-muse/tree/main/Apps/leveld) — *Your Life. Your Level.*
-A cross-platform goal-RPG app — set real-life goals, earn XP, level up, unlock achievements and rewards, battle bosses, and grow your attributes.
+A cross-platform goal-RPG app — set real-life goals, earn XP, level up, unlock achievements and rewards, battle bosses, and grow your attributes. **[📱 Download LEVELD v1.0 APK](https://github.com/gulzarpeercodes/Cute-muse/releases/download/leveld-v1.0/LEVELD.apk)**
 `React Native` · `Expo` · `TypeScript` · `Supabase`
 
 ### 🏎️ [Highway Driving Simulator](https://github.com/gulzarpeercodes/Cute-muse/tree/main/Games/highway-driving-simulator) — *play it in your browser*
