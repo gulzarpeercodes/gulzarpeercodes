@@ -28,41 +28,21 @@
 
 ## 🚀 Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🎮 [LEVELD](https://github.com/gulzarpeercodes/Cute-muse/tree/main/Apps/leveld)
-**Your Life. Your Level.**
+### 🎮 [LEVELD](https://github.com/gulzarpeercodes/Cute-muse/tree/main/Apps/leveld) — *Your Life. Your Level.*
 A cross-platform goal-RPG app — set real-life goals, earn XP, level up, unlock achievements and rewards, battle bosses, and grow your attributes.
 `React Native` · `Expo` · `TypeScript` · `Supabase`
 
-    </td>
-    <td width="50%" valign="top">
-
-### 🏎️ [Highway Driving Simulator](https://github.com/gulzarpeercodes/Cute-muse/tree/main/Games/highway-driving-simulator)
-A browser-based **3D highway driving game** in a stylised low-poly mountain world — winding roads, pine forests, guardrails and a red coupe.
+### 🏎️ [Highway Driving Simulator](https://github.com/gulzarpeercodes/Cute-muse/tree/main/Games/highway-driving-simulator) — *play it in your browser*
+A browser-based **3D highway driving game** in a stylised low-poly mountain world — winding roads, pine forests, guardrails and a red coupe. **[▶ Play now](https://gulzarpeercodes.github.io/Cute-muse/highway-driving-simulator/)**
 `Three.js` · `TypeScript` · `Vite` · `Rapier.js` · `React`
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
 
 ### 👕 [Clothing Store Website](https://github.com/gulzarpeercodes/Cute-muse/tree/main/Websites/clothing-store)
 A clean clothing-store website template with product filters, quick-view sizes and a shopping bag.
 `HTML` · `CSS` · `JavaScript`
 
-    </td>
-    <td width="50%" valign="top">
-
 ### 🐍 [Python Projects](https://github.com/gulzarpeercodes/advance_python_projects)
 Where the coding journey began — basic to advanced Python projects, built while learning.
 `Python`
-
-    </td>
-  </tr>
-</table>
 
 <div align="center">
 
